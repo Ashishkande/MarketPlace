@@ -1,0 +1,134 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global Theme */
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  /* Force Light Theme */
+  color-scheme: light;
+
+  background-color: #f9fafb;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Reset */
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #f9fafb;
+  color: #111827;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f3f4f6;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Components */
+@layer components {
+  /* Input Fields */
+  .input-field {
+    @apply w-full
+           px-4
+           py-3
+           bg-white
+           text-gray-900
+           placeholder:text-gray-400
+           border
+           border-gray-300
+           rounded-lg
+           focus:outline-none
+           focus:ring-2
+           focus:ring-primary-500
+           focus:border-transparent
+           transition-all
+           duration-200
+           dark:bg-gray-700
+           dark:text-white
+           dark:placeholder:text-gray-400
+           dark:border-gray-600;
+  }
+
+  /* Primary Button */
+  .btn-primary {
+    @apply px-4
+           py-2
+           bg-primary-600
+           text-white
+           rounded-lg
+           hover:bg-primary-700
+           focus:outline-none
+           focus:ring-2
+           focus:ring-primary-500
+           focus:ring-offset-2
+           transition-all
+           duration-200
+           disabled:opacity-50
+           disabled:cursor-not-allowed;
+  }
+
+  /* Secondary Button */
+  .btn-secondary {
+    @apply px-4
+           py-2
+           bg-gray-200
+           text-gray-900
+           rounded-lg
+           hover:bg-gray-300
+           focus:outline-none
+           focus:ring-2
+           focus:ring-gray-500
+           focus:ring-offset-2
+           transition-all
+           duration-200
+           dark:bg-gray-700
+           dark:text-white
+           dark:hover:bg-gray-600;
+  }
+
+  /* Cards */
+  .card {
+    @apply bg-white
+           border
+           border-gray-200
+           rounded-xl
+           shadow-sm
+           p-6
+           dark:bg-gray-800
+           dark:border-gray-700;
+  }
+}
